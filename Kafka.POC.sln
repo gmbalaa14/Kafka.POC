@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kafka.Producer", "Kafka.Producer\Kafka.Producer.csproj", "{D117527D-CC90-43EB-8C5A-6F0EC9BF2C54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kafka.Consumer", "Kafka.Consumer\Kafka.Consumer.csproj", "{BE3746A5-D62A-40C8-90DB-2DD8B016C6C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kafka.Model", "Kafka.Model\Kafka.Model.csproj", "{F565C2CF-BDC0-4071-A8C4-A0866D7698F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kafka.SSL", "Kafka.SSL\Kafka.SSL.csproj", "{EB906D7C-F608-4AEE-AF32-0BB03C036337}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D117527D-CC90-43EB-8C5A-6F0EC9BF2C54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D117527D-CC90-43EB-8C5A-6F0EC9BF2C54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D117527D-CC90-43EB-8C5A-6F0EC9BF2C54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D117527D-CC90-43EB-8C5A-6F0EC9BF2C54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE3746A5-D62A-40C8-90DB-2DD8B016C6C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE3746A5-D62A-40C8-90DB-2DD8B016C6C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE3746A5-D62A-40C8-90DB-2DD8B016C6C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE3746A5-D62A-40C8-90DB-2DD8B016C6C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F565C2CF-BDC0-4071-A8C4-A0866D7698F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F565C2CF-BDC0-4071-A8C4-A0866D7698F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F565C2CF-BDC0-4071-A8C4-A0866D7698F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F565C2CF-BDC0-4071-A8C4-A0866D7698F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB906D7C-F608-4AEE-AF32-0BB03C036337}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB906D7C-F608-4AEE-AF32-0BB03C036337}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB906D7C-F608-4AEE-AF32-0BB03C036337}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB906D7C-F608-4AEE-AF32-0BB03C036337}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E64C40F7-5CB9-4917-98BE-B54DA571C524}
+	EndGlobalSection
+EndGlobal
